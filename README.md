@@ -1,4 +1,4 @@
-# Leonell-Projeto-Riff-World-E-commerce
+# Leonell-Projeto-Riff-World | TCC Colégio Estadual Professor Francisco Lima da Silva 2k25
 ### Principais Recursos
 
 * **Catálogo Intuitivo:** Navegação para explorar produtos.
